@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 38px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 42px;
+}
+
+:root {
+  color-scheme: light dark;
+  /* 晨光模式：雾蓝纸面 + 墨蓝字 */
+  --bg: #e9ecf4;
+  --surface: #f7f8fc;
+  --surface-2: #dde3f0;
+  --text: #1a2036;
+  --dim: #5b6480;
+  --border: #ccd3e4;
+  --accent: #b97a2e;
+  --on-accent: #fff8ee;
+  --teal: #1f7a6d;
+  --night: #11162a;
+  --radius: 16px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* 深夜电台：墨蓝夜色 + 月白 + 暖琥珀 */
+    --bg: #0b0e1a;
+    --surface: #151b30;
+    --surface-2: #1d2542;
+    --text: #e8e6df;
+    --dim: #9aa3c0;
+    --border: #2a3355;
+    --accent: #e0a458;
+    --on-accent: #241503;
+    --teal: #7fd1c0;
+    --night: #05070f;
+  }
+}
+
+.font-serif-cn {
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+}
+
+body {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1); opacity: 0.55; }
+  50% { transform: scale(1.35); opacity: 1; }
+}
+.breathe-dot {
+  animation: breathe 4.5s ease-in-out infinite;
+}
+
+@keyframes wave-bar {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+.wave-bar {
+  transform-origin: center;
+  animation: wave-bar 0.9s ease-in-out infinite;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-in {
+  animation: fade-in 0.35s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .breathe-dot, .wave-bar, .fade-in {
+    animation: none;
+  }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}

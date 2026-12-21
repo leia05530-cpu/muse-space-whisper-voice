@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "冷知识耳语与实时语音",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "冷知识",
+    "耳语朗读",
+    "语音对话"
+  ],
+  "summary": "每晚三条冷知识耳语朗读，还能语音聊天",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

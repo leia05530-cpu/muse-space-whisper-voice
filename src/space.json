@@ -1,0 +1,8 @@
+{
+  "description": "每日冷知识耳语朗读定时暗屏、实时语音对话附和。",
+  "entry": "client/dist/index.html",
+  "name": "冷知识耳语与实时语音",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "whisper-voice"
+}
